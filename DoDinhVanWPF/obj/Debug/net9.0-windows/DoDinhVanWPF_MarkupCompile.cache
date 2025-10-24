@@ -1,0 +1,20 @@
+﻿DoDinhVanWPF
+
+
+winexe
+C#
+.cs
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\DoDinhVanWPF\obj\Debug\net9.0-windows\
+DoDinhVanWPF
+none
+false
+TRACE;DEBUG;NET;NET9_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\HotelManagementSystem\DoDinhVanWPF\App.xaml
+16915917984
+
+22-1093881008
+238-1550227871
+MainWindow.xaml;Views\AdminWindow.xaml;Views\BookingDialog.xaml;Views\BookingsView.xaml;Views\CustomerDialog.xaml;Views\CustomerHistoryView.xaml;Views\CustomerProfileView.xaml;Views\CustomersView.xaml;Views\CustomerWindow.xaml;Views\LoginWindow.xaml;Views\ReportView.xaml;Views\RoomDialog.xaml;Views\RoomPickerDialog.xaml;Views\RoomsView.xaml;Views\RoomTypeDialog.xaml;Views\RoomTypesView.xaml;
+
+False
+
